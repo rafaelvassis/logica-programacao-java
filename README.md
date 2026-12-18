@@ -38,7 +38,7 @@ src/
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/rafaelvassis/logica-programacao-java.git
    ```
 2. Abra a pasta do projeto no **IntelliJ IDEA**.
 3. Navegue até `src/lista01/`, abra a classe do exercício desejado e clique no botão **Run** (▶) ao lado do método `main`.
