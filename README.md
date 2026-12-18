@@ -19,7 +19,7 @@ src/
       └── ...
 ```
 
-## 📋 Lista de Exercícios 01
+## 📋 Lista de Exercícios 01 - Foco: comandos introdutórios
 
 | Exercício | Descrição | Status |
 | :--- | :--- | :---: |
@@ -33,6 +33,13 @@ src/
 | [Exercicio08](src/lista01/Exercicio08.java) | Cálculo de gorjeta e valor total em restaurante | ✅ |
 | [Exercicio09](src/lista01/Exercicio09.java) | Conversão de ângulo (`graus` para `radianos`) | ✅ |
 | [Exercicio10](src/lista01/Exercicio10.java) | Inversão de número inteiro de 3 dígitos (`CDU` → `UDC`) | ✅ |
+| [Exercicio11](src/lista01/Exercicio11.java) | Cálculo de pressão de gases ($PV = NRT$) | ✅ |
+| [Exercicio12](src/lista01/Exercicio12.java) | Cálculo de montante com juros compostos ($M = C(1+i)^t$) | ✅ |
+| [Exercicio13](src/lista01/Exercicio13.java) | Interpolação linear entre dois pontos | ✅ |
+| [Exercicio14](src/lista01/Exercicio14.java) | Verificação de divisibilidade por 3 e por 5 simultaneamente | ✅ |
+| [Exercicio15](src/lista01/Exercicio15.java) | Validação de existência de um triângulo | ✅ |
+| [Exercicio16](src/lista01/Exercicio16.java) | Cálculo de preço total de encomenda de coxinhas com desconto | ✅ |
+
 
 ## 🚀 Como executar
 
