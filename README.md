@@ -24,15 +24,15 @@ src/
 | Exercício | Descrição | Status |
 | :--- | :--- | :---: |
 | [Exercicio01](src/lista01/Exercicio01.java) | Conversão de velocidade (`km/h` para `m/s`) | ✅ |
-| [Exercicio02](src/lista01/Exercicio02.java) | Perímetro, área e diagonal de um quadrado | ⬜ |
-| [Exercicio03](src/lista01/Exercicio03.java) | Perímetro, área e diagonal de um retângulo | ⬜ |
-| [Exercicio04](src/lista01/Exercicio04.java) | Conversão de temperatura (`Fahrenheit` para `Celsius`) | ⬜ |
-| [Exercicio05](src/lista01/Exercicio05.java) | Percentual de votos brancos, nulos e válidos | ⬜ |
-| [Exercicio06](src/lista01/Exercicio06.java) | Troca de valores entre duas variáveis (`varA` e `varB`) | ⬜ |
-| [Exercicio07](src/lista01/Exercicio07.java) | Conversão de Real para Dólar (2 casas decimais) | ⬜ |
-| [Exercicio08](src/lista01/Exercicio08.java) | Cálculo de gorjeta e valor total em restaurante | ⬜ |
-| [Exercicio09](src/lista01/Exercicio09.java) | Conversão de ângulo (`graus` para `radianos`) | ⬜ |
-| [Exercicio10](src/lista01/Exercicio10.java) | Inversão de número inteiro de 3 dígitos (`CDU` → `UDC`) | ⬜ |
+| [Exercicio02](src/lista01/Exercicio02.java) | Perímetro, área e diagonal de um quadrado | ✅ |
+| [Exercicio03](src/lista01/Exercicio03.java) | Perímetro, área e diagonal de um retângulo | ✅ |
+| [Exercicio04](src/lista01/Exercicio04.java) | Conversão de temperatura (`Fahrenheit` para `Celsius`) | ✅ |
+| [Exercicio05](src/lista01/Exercicio05.java) | Percentual de votos brancos, nulos e válidos | ✅ |
+| [Exercicio06](src/lista01/Exercicio06.java) | Troca de valores entre duas variáveis (`varA` e `varB`) | ✅ |
+| [Exercicio07](src/lista01/Exercicio07.java) | Conversão de Real para Dólar (2 casas decimais) | ✅ |
+| [Exercicio08](src/lista01/Exercicio08.java) | Cálculo de gorjeta e valor total em restaurante | ✅ |
+| [Exercicio09](src/lista01/Exercicio09.java) | Conversão de ângulo (`graus` para `radianos`) | ✅ |
+| [Exercicio10](src/lista01/Exercicio10.java) | Inversão de número inteiro de 3 dígitos (`CDU` → `UDC`) | ✅ |
 
 ## 🚀 Como executar
 
